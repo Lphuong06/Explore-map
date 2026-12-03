@@ -1,5 +1,7 @@
 # MAV + OneFormer + world-voxel evidence
 
+**Version 2:** See [GEOMETRY_V2.md](GEOMETRY_V2.md) for the new geometry re-observation score, available inputs, configuration and validation.
+
 Combined RGB-D mapping pipeline: MapAnything reconstructs submaps, MAV aligns
 and optimizes poses with SALAD loop closure, and OneFormer labels the exact
 preprocessed RGB grid. World voxels accumulate semantic evidence and geometry

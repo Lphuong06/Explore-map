@@ -1,6 +1,7 @@
 {
   ".gitignore": "be315701e02c4b9af13d7edff031487e1608685a4d81ac49c73fee63fdf763d3",
-  "README.md": "39b397962f78ce3e1d569f4da5f59b90a6fb91b54da7d3dea0c3c89411f7ffa5",
+  "GEOMETRY_V2.md": "b7ce35e8987850417926dadb7d541ed0a01cdc4cf36e57ab2f396921a6c2852a",
+  "README.md": "34ac6bdeadd3407e593e2928b8686467020d60c6fc42b3fda18a2d414c52299c",
   "docs/COMBINED.md": "22560d012dc6b54b8d896895174a7dcba9845b3b1b4d7bb16918402d6b396342",
   "map_reconstruction/README.md": "d5624e0e8431cab76aa3813f985b47be3375ed8c9fb77b14829951f88b78e559",
   "map_reconstruction/configs/semantic/replica_classes.json": "de20705d044acb04a24ad9a6b7e866935b9ad90d42995be5ec3991d46c2d0bb8",
@@ -24,11 +25,12 @@
   "map_reconstruction/src/loop/vpr/helper.py": "317feacccaa8eb52388030b906f72c9eef220e7d82c9ee846c5dc01d5a66e2e6",
   "map_reconstruction/src/ma_slam/__init__.py": "bfde976ed507e8011d6ca0795e80b941b17282be348f20c2b1aa16ca13c77058",
   "map_reconstruction/src/ma_slam/debug_ply.py": "a0f73bc15dc1d6e144c5c63fb954979b700f5c1a51e81233f673a33770a4155b",
+  "map_reconstruction/src/ma_slam/geometry_v2.py": "9ddc537f96742f22d59b27d259e572a2243d7d5b85ccf675f3e69f0f59adf227",
   "map_reconstruction/src/ma_slam/graph.py": "0d8248ee210e50836c3f71238b1934c243f9eeddae4d9eb8a4309d27a49e1248",
   "map_reconstruction/src/ma_slam/loop.py": "83c234c25d70f473c34b08c6e4c42946fabe9b0488e5c0c187fb79b67b2a6560",
   "map_reconstruction/src/ma_slam/map.py": "7a26dc61933459d113f14a514cd4b18d8cfb046a067ab91d4b3b1bd24dbbf6b9",
   "map_reconstruction/src/ma_slam/map_store.py": "019949ea86065eed1f93b1f36ed86a35dd4a5f162e28a0ce458ef31f7fdde168",
-  "map_reconstruction/src/ma_slam/observation.py": "26df9c67c23643e7ee7feefe47fb92842314aa5aebdc710bfae22a0dff775249",
+  "map_reconstruction/src/ma_slam/observation.py": "506639093a2721e48a7a871d35979b789b6fcf2db281ef37b6fbe33b18f428d1",
   "map_reconstruction/src/ma_slam/region_evidence.py": "26a97d9e89d0f071aab9648864a2ac9ba2ed12a095bf5a04c7981360651db5cd",
   "map_reconstruction/src/ma_slam/reobserve.py": "56aefb7cf886b2e30a2721ada561a06af7120fba61d244b0f5fc8bd38745d928",
   "map_reconstruction/src/ma_slam/run.py": "e3dd97f6057f4f833fa89845818f9b384b9c43164607df26611b91214b7a6107",
@@ -42,6 +44,7 @@
   "map_reconstruction/src/model/inputs.py": "85b4f7684ab90179580d23ad16df8d556feaff56838ea8dee8868edc3d2687d1",
   "map_reconstruction/src/model/ma_infer.py": "0687fb7c9a53964fb6a746c137226b16223d7b4c2913ced1b09cc3c0c766a996",
   "map_reconstruction/tests/test_geometry_offload.py": "adb454aea1aa3cf197178aa650ad2b95119f89ca998ff3ae5226e813a2dc6c9d",
+  "map_reconstruction/tests/test_geometry_v2.py": "48efc9a7be1e497c83bfc30619cae13230442aa4da9d35ffcec3c10ae44c78ac",
   "map_reconstruction/tests/test_observation.py": "f837a8b2565b15ffdb2e2447488a68ba72b3dd4f199835c49868f759b1035ce7",
   "map_reconstruction/tests/test_region_evidence.py": "a8c178bf9e8f8b6b1f145dd56fd052b11b10cf4ed67cc7c71127bd28c9878ea0",
   "map_reconstruction/tests/test_reobserve.py": "35a8bcbe19debf2ee3583a13dabb99a63f8bdbe13dbaad9b098b24147e66a1f1",
@@ -51,5 +54,6 @@
   "map_reconstruction/tools/run_combined.sh": "6f9e7eba5188c6257e0c945f378f98647b80ffc5718e5560f157d750eb8b894f",
   "requirements-combined.txt": "f4b3b7f871efbdedaf3c67e3a655d815e366c8aa558263f578c8e2bdc12427af",
   "requirements-x86_64.txt": "751d10542972e4f83762aab1530f9afe4b49340adeb1596e483f12b5cf6c4019",
-  "tools/export_combined.py": "6da6ba59e2fc54a550e704911165216aeb743995dab23de5d42a743db252e2b9"
+  "tools/export_combined.py": "6da6ba59e2fc54a550e704911165216aeb743995dab23de5d42a743db252e2b9",
+  "tools/replay_v2_observations.py": "3df7a2d9ce40fa1c898d7b2450dc5d7ea065dd3ca031dda9e1862b6c74be2677"
 }
